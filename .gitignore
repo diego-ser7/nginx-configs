@@ -1,0 +1,9 @@
+# local ignores - diego-ser7
+build/
+.env.*.local
+*.bak
+*.swp
+coverage/
+.pytest_cache/
+*.log
+.DS_Store
